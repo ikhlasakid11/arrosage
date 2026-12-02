@@ -1,5 +1,10 @@
 # Arrosage
 
+Version actuelle : **test du 2 decembre 2026**. Le capteur de luminosite
+LTR-303ALS-01 est ajoute en complement du SHT40 et les resistances
+d'hysteresis du BQ25570 reprennent la nomenclature de reference EDU_RAK_2026.
+Voir [l'integration du LTR et le calcul des seuils](docs/TEST_LTR_20261202.md).
+
 Projet electronique KiCad 10. Ouvrir `arrosage.kicad_pro`.
 
 Le schema principal `arrosage.kicad_sch` utilise trois sous-feuilles :
@@ -32,7 +37,7 @@ bibliotheque `Arrosage_RF`. Voir [les cotes, raccords et limites de l'import](do
 
 La carte est maintenant placee et routee en **35 x 55 mm, deux couches,
 epaisseur 1,6 mm**, avec 25 % de la surface reservee a l'antenne.
-La **version test du 25 novembre 2026** place l'U.FL sur le trajet RF, ajoute
+La **version precedente du 25 novembre 2026** place l'U.FL sur le trajet RF, ajoute
 les reperes en serigraphie, degage le bornier solaire et retire les sept
 resistances alternatives inutiles. Voir [les modifications et controles de
 la version test](docs/TEST_35x55.md), les vues du PCB et le plan d'implantation.

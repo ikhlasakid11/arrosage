@@ -1,0 +1,26 @@
+{
+  "source_reference": "EDU_RAK_2026/Hardware/pcb/bom.csv",
+  "source_calculator": "https://www.ti.com/tool/download/SLUC484",
+  "source_datasheet": "https://www.ti.com/lit/ds/symlink/bq25570.pdf",
+  "VBIAS_nominal_V": 1.21,
+  "resistances_MOhm": {
+    "ROV1": 7.15,
+    "ROV2": 8.66,
+    "ROK1": 4.22,
+    "ROK2": 7.87,
+    "ROK3": 1.1,
+    "ROUT1": 4.64,
+    "ROUT2": 8.25
+  },
+  "VBAT_OK_low_V": 3.4665639810426536,
+  "VBAT_OK_HYST_high_V": 3.78196682464455,
+  "hysteresis_V": 0.3154028436018965,
+  "VBAT_OV_V": 4.013307692307692,
+  "VOUT_V": 3.3614008620689657,
+  "ROV_sum_MOhm": 15.81,
+  "ROK_sum_MOhm": 13.19,
+  "ROUT_sum_MOhm": 12.89,
+  "storage_reference": null,
+  "storage_max_voltage_V": null,
+  "ROV_sum_above_TI_recommendation": true
+}

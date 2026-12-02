@@ -1,0 +1,38 @@
+{
+  "version": "test_ltr_20261202",
+  "footprints": 42,
+  "board_mm": [
+    35,
+    55
+  ],
+  "thickness_mm": 1.6,
+  "copper_layers": 2,
+  "antenna_unchanged": true,
+  "existing_component_positions_unchanged": true,
+  "values_changed": {
+    "ROK3": [
+      "1.02M",
+      "1.1M"
+    ],
+    "ROK1": [
+      "4.12M",
+      "4.22M"
+    ]
+  },
+  "U4_pins": {
+    "1": "PWR",
+    "2": "unconnected-(U4-NC-Pad2)",
+    "3": "GND",
+    "4": "SCL",
+    "5": "unconnected-(U4-INT-Pad5)",
+    "6": "SDA"
+  },
+  "drc_violations": 0,
+  "unconnected_items": 0,
+  "schematic_parity": 0,
+  "erc_errors": 0,
+  "erc_warnings_unchanged": 6,
+  "track_segments": 1473,
+  "vias": 85,
+  "pcb_sha256": "9fb4fd1199701c8c109849c4cfb46f88f48d77844b5df7288aa79266476c9ebc"
+}

@@ -4408,7 +4408,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1.02M"
+		(property "Value" "1.1M"
 			(at 224.79 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6119,7 +6119,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.12M"
+		(property "Value" "4.22M"
 			(at 224.79 124.4599 0)
 			(show_name no)
 			(do_not_autoplace no)

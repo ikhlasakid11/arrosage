@@ -1,5 +1,8 @@
 # Version test — carte arrosage 35 × 55 mm
 
+Rapport historique du 25 novembre 2026. Pour la version actuelle avec le
+LTR-303, voir [la mise à jour du 2 décembre 2026](TEST_LTR_20261202.md).
+
 Mise à jour du 25 novembre 2026, KiCad 10. La carte conserve deux couches,
 une épaisseur de 1,6 mm et le quart supérieur de 35 × 13,75 mm réservé à
 l'antenne A2. Les composants occupent les trois quarts restants.
