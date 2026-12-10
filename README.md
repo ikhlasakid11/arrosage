@@ -1,6 +1,7 @@
 # Arrosage
 
-Version actuelle : **test du 2 decembre 2026**. Le capteur de luminosite
+Version actuelle : **test synchronise du 10 decembre 2026**.
+Voir [la synthese de toutes les modifications et les controles actualises](docs/MISE_A_JOUR_20261210.md). Le capteur de luminosite
 LTR-303ALS-01 est ajoute en complement du SHT40 et les resistances
 d'hysteresis du BQ25570 reprennent la nomenclature de reference EDU_RAK_2026.
 Voir [l'integration du LTR et le calcul des seuils](docs/TEST_LTR_20261202.md).
