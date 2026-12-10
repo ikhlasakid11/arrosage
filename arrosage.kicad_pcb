@@ -1194,9 +1194,9 @@
 			(uuid "b8d9ce0c-3048-4e31-8567-fbbd0d7ebff5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/RF_Module.3dshapes/RAK3172.step"
+		(model "${KIPRJMOD}/3dmodels/RAK3172.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz -7.5 -7.5 0)
 			)
 			(scale
 				(xyz 1 1 1)
