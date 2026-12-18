@@ -1,10 +1,14 @@
 # Arrosage
 
-Version actuelle : **test synchronise du 10 decembre 2026**.
-Voir [la synthese de toutes les modifications et les controles actualises](docs/MISE_A_JOUR_20261210.md). Le capteur de luminosite
-LTR-303ALS-01 est ajoute en complement du SHT40 et les resistances
-d'hysteresis du BQ25570 reprennent la nomenclature de reference EDU_RAK_2026.
-Voir [l'integration du LTR et le calcul des seuils](docs/TEST_LTR_20261202.md).
+Version actuelle : **AKID - mise a jour du 18 decembre 2026**.
+
+- Nom **AKID** sur la carte ; fonctions des contacts indiquees au verso.
+- Ajout de **C2 = 100 nF** entre PWR et GND pres du LTR-303 ; C5 = 1 uF et SHT40 conserves.
+- Retrait des connecteurs GPIO **J2/J4** ; blocs BOOT et NRST conserves.
+- [Modifications, tableau des broches et vues actualisees](docs/MODIFICATIONS_AKID_20261218.md).
+
+Les valeurs d'hysteresis precedemment calculees sont conservees.
+Voir [les calculs et les limites de validation](docs/TEST_LTR_20261202.md).
 
 Projet electronique KiCad 10. Ouvrir `arrosage.kicad_pro`.
 

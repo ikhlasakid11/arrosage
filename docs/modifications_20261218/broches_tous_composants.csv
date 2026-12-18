@@ -1,0 +1,140 @@
+﻿Composant;Valeur;Broche;Fonction_schema;Reseau;Usage
+A2;IFA_868MHz_CST_A2;1;VIN;Net-(A2-VIN);Connectee
+A2;IFA_868MHz_CST_A2;2;GND;GND;Connectee
+C1;100nF;1;;PWR;Connectee
+C1;100nF;2;;GND;Connectee
+C2;100nF;1;;GND;Connectee
+C2;100nF;2;;PWR;Connectee
+C22;100uF;1;;Net-(U3-VBAT);Connectee
+C22;100uF;2;;GND;Connectee
+C3;100nF;1;;NRST;Connectee
+C3;100nF;2;;GND;Connectee
+C4;100nF;1;;Net-(U3-VBAT);Connectee
+C4;100nF;2;;GND;Connectee
+C5;1uF;1;;PWR;Connectee
+C5;1uF;2;;GND;Connectee
+C6;DNP;1;;GND;Connectee
+C6;DNP;2;;/Microcontroleur/RF_MATCH;Connectee
+CBYP1;100nF;1;;VOUT_EN;Connectee
+CBYP1;100nF;2;;GND;Connectee
+CIN1;100nF;1;;Net-(J5-Pin_2);Connectee
+CIN1;100nF;2;;GND;Connectee
+CIN2;4.7uF;1;;Net-(J5-Pin_2);Connectee
+CIN2;4.7uF;2;;GND;Connectee
+COUT1;22uF;1;;GND;Connectee
+COUT1;22uF;2;;Net-(J6-Pin_1);Connectee
+CREF1;10nF;1;;Net-(U3-VREF_SAMP);Connectee
+CREF1;10nF;2;;GND;Connectee
+CSTOR1;22uF;1;;VOUT_EN;Connectee
+CSTOR1;22uF;2;;GND;Connectee
+J1;Conn_01x04_Pin;1;Pin_1;PWR;Connectee
+J1;Conn_01x04_Pin;2;Pin_2;UART2_RX;Connectee
+J1;Conn_01x04_Pin;3;Pin_3;UART2_TX;Connectee
+J1;Conn_01x04_Pin;4;Pin_4;GND;Connectee
+J10;P-MFC;1;Pin_1;Net-(J10-Pin_1);Connectee
+J10;P-MFC;2;Pin_2;GND;Connectee
+J19;Conn_01x02_Socket;1;Pin_1;GND;Connectee
+J19;Conn_01x02_Socket;2;Pin_2;VOUT_EN;Connectee
+J3;Conn_Coaxial_Small;1;In;/Microcontroleur/RF_MATCH;Connectee
+J3;Conn_Coaxial_Small;2;Ext;GND;Connectee
+J5;Conn_01x02_Pin;1;Pin_1;Net-(J10-Pin_1);Connectee
+J5;Conn_01x02_Pin;2;Pin_2;Net-(J5-Pin_2);Connectee
+J6;Conn_01x02_Pin;1;Pin_1;Net-(J6-Pin_1);Connectee
+J6;Conn_01x02_Pin;2;Pin_2;PWR;Connectee
+L1;DNP;1;1;GND;Connectee
+L1;DNP;2;2;Net-(A2-VIN);Connectee
+LBOOST1;22uH;1;1;Net-(J5-Pin_2);Connectee
+LBOOST1;22uH;2;2;Net-(U3-LBOOST);Connectee
+LBUCK1;10uH;1;1;Net-(U3-LBUCK);Connectee
+LBUCK1;10uH;2;2;Net-(J6-Pin_1);Connectee
+R1;4.7K;1;;PWR;Connectee
+R1;4.7K;2;;SDA;Connectee
+R3;100k;1;;BOOT;Connectee
+R3;100k;2;;GND;Connectee
+R4;0;1;;/Microcontroleur/RF_FEED;Connectee
+R4;0;2;;/Microcontroleur/RF_MATCH;Connectee
+R5;4.7K;1;;PWR;Connectee
+R5;4.7K;2;;SCL;Connectee
+R6;0;1;;/Microcontroleur/RF_MATCH;Connectee
+R6;0;2;;Net-(A2-VIN);Connectee
+ROK1;4.22M;1;;Net-(U3-OK_PROG);Connectee
+ROK1;4.22M;2;;GND;Connectee
+ROK2;7.87M;1;;Net-(U3-OK_HYST);Connectee
+ROK2;7.87M;2;;Net-(U3-OK_PROG);Connectee
+ROK3;1.1M;1;;/BQ25570/VRDIV;Connectee
+ROK3;1.1M;2;;Net-(U3-OK_HYST);Connectee
+ROUT1;4.64M;1;;Net-(U3-VOUT_SET);Connectee
+ROUT1;4.64M;2;;GND;Connectee
+ROUT2;8.25M;1;;/BQ25570/VRDIV;Connectee
+ROUT2;8.25M;2;;Net-(U3-VOUT_SET);Connectee
+ROV1;7.15M;1;;Net-(U3-VBAT_OV);Connectee
+ROV1;7.15M;2;;GND;Connectee
+ROV2;8.66M;1;;/BQ25570/VRDIV;Connectee
+ROV2;8.66M;2;;Net-(U3-VBAT_OV);Connectee
+SW1;B3U-1000P;1;A;BOOT;Connectee
+SW1;B3U-1000P;2;B;PWR;Connectee
+SW2;B3U-1000P;1;A;NRST;Connectee
+SW2;B3U-1000P;2;B;GND;Connectee
+U1;RAK3172-xx-8-SM-xI;1;UART2_RX/PA3;UART2_RX;Connectee
+U1;RAK3172-xx-8-SM-xI;2;UART2_TX/PA2;UART2_TX;Connectee
+U1;RAK3172-xx-8-SM-xI;3;PA15/PIN_A4;unconnected-(U1-PA15/PIN_A4-Pad3);Non connectee volontairement
+U1;RAK3172-xx-8-SM-xI;4;PB6/UART1_TX;unconnected-(U1-PB6/UART1_TX-Pad4);Non connectee volontairement
+U1;RAK3172-xx-8-SM-xI;5;PB7/UART1_RX;unconnected-(U1-PB7/UART1_RX-Pad5);Non connectee volontairement
+U1;RAK3172-xx-8-SM-xI;6;PA1;unconnected-(U1-PA1-Pad6);Non connectee volontairement
+U1;RAK3172-xx-8-SM-xI;7;PA13/SWDIO;unconnected-(U1-PA13/SWDIO-Pad7);Non connectee volontairement
+U1;RAK3172-xx-8-SM-xI;8;PA14/SWCLK;unconnected-(U1-PA14/SWCLK-Pad8);Non connectee volontairement
+U1;RAK3172-xx-8-SM-xI;9;PA12/SCL;SCL;Connectee
+U1;RAK3172-xx-8-SM-xI;10;PA11/SDA;SDA;Connectee
+U1;RAK3172-xx-8-SM-xI;11;GND;GND;Connectee
+U1;RAK3172-xx-8-SM-xI;12;RF;/Microcontroleur/RF_FEED;Connectee
+U1;RAK3172-xx-8-SM-xI;13;PA7/SPI1_MOSI;unconnected-(U1-PA7/SPI1_MOSI-Pad13);Non connectee volontairement
+U1;RAK3172-xx-8-SM-xI;14;PA6/SPI1_MISO;unconnected-(U1-PA6/SPI1_MISO-Pad14);Non connectee volontairement
+U1;RAK3172-xx-8-SM-xI;15;PA5/SPI1_CLK;unconnected-(U1-PA5/SPI1_CLK-Pad15);Non connectee volontairement
+U1;RAK3172-xx-8-SM-xI;16;PA4/~{SPI1_SS};unconnected-(U1-PA4/~{SPI1_SS}-Pad16);Non connectee volontairement
+U1;RAK3172-xx-8-SM-xI;17;GND;GND;Connectee
+U1;RAK3172-xx-8-SM-xI;18;GND;GND;Connectee
+U1;RAK3172-xx-8-SM-xI;19;PA8;unconnected-(U1-PA8-Pad19);Non connectee volontairement
+U1;RAK3172-xx-8-SM-xI;20;PA9;unconnected-(U1-PA9-Pad20);Non connectee volontairement
+U1;RAK3172-xx-8-SM-xI;21;BOOT0;BOOT;Connectee
+U1;RAK3172-xx-8-SM-xI;22;~{RST};NRST;Connectee
+U1;RAK3172-xx-8-SM-xI;23;GND;GND;Connectee
+U1;RAK3172-xx-8-SM-xI;24;VDD;PWR;Connectee
+U1;RAK3172-xx-8-SM-xI;25;PA10/PIN_A3;unconnected-(U1-PA10/PIN_A3-Pad25);Non connectee volontairement
+U1;RAK3172-xx-8-SM-xI;26;PB2/PIN_A2;unconnected-(U1-PB2/PIN_A2-Pad26);Non connectee volontairement
+U1;RAK3172-xx-8-SM-xI;27;PB12;unconnected-(U1-PB12-Pad27);Non connectee volontairement
+U1;RAK3172-xx-8-SM-xI;28;GND;GND;Connectee
+U1;RAK3172-xx-8-SM-xI;29;PA0;unconnected-(U1-PA0-Pad29);Non connectee volontairement
+U1;RAK3172-xx-8-SM-xI;30;PB5;unconnected-(U1-PB5-Pad30);Non connectee volontairement
+U1;RAK3172-xx-8-SM-xI;31;PB4/PIN_A1;unconnected-(U1-PB4/PIN_A1-Pad31);Non connectee volontairement
+U1;RAK3172-xx-8-SM-xI;32;PB3/PIN_A0;unconnected-(U1-PB3/PIN_A0-Pad32);Non connectee volontairement
+U2;SHT40;1;SDA;SDA;Connectee
+U2;SHT40;2;SCL;SCL;Connectee
+U2;SHT40;3;VDD;PWR;Connectee
+U2;SHT40;4;VSS;GND;Connectee
+U3;BQ25570;1;VSS;GND;Connectee
+U3;BQ25570;2;VIN_DC;Net-(J5-Pin_2);Connectee
+U3;BQ25570;3;VOC_SAMP;VOUT_EN;Connectee
+U3;BQ25570;4;VREF_SAMP;Net-(U3-VREF_SAMP);Connectee
+U3;BQ25570;5;~{EN};'EN;Connectee
+U3;BQ25570;6;VOUT_EN;VOUT_EN;Connectee
+U3;BQ25570;7;VBAT_OV;Net-(U3-VBAT_OV);Connectee
+U3;BQ25570;8;VRDIV;/BQ25570/VRDIV;Connectee
+U3;BQ25570;9;VSS;GND;Connectee
+U3;BQ25570;10;OK_HYST;Net-(U3-OK_HYST);Connectee
+U3;BQ25570;11;OK_PROG;Net-(U3-OK_PROG);Connectee
+U3;BQ25570;12;VOUT_SET;Net-(U3-VOUT_SET);Connectee
+U3;BQ25570;13;VBAT_OK;VBAT_OK;Connectee
+U3;BQ25570;14;VOUT;Net-(J6-Pin_1);Connectee
+U3;BQ25570;15;VSS;GND;Connectee
+U3;BQ25570;16;LBUCK;Net-(U3-LBUCK);Connectee
+U3;BQ25570;17;VSS;GND;Connectee
+U3;BQ25570;18;VBAT;Net-(U3-VBAT);Connectee
+U3;BQ25570;19;VSTOR;VOUT_EN;Connectee
+U3;BQ25570;20;LBOOST;Net-(U3-LBOOST);Connectee
+U3;BQ25570;21;VSS;GND;Connectee
+U4;LTR-303ALS-01;1;VDD;PWR;Connectee
+U4;LTR-303ALS-01;2;NC;unconnected-(U4-NC-Pad2);Non connectee volontairement
+U4;LTR-303ALS-01;3;GND;GND;Connectee
+U4;LTR-303ALS-01;4;SCL;SCL;Connectee
+U4;LTR-303ALS-01;5;INT;unconnected-(U4-INT-Pad5);Non connectee volontairement
+U4;LTR-303ALS-01;6;SDA;SDA;Connectee

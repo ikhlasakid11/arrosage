@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-18",
+  "footprints": 41,
+  "added": [
+    "C2 100nF PWR-GND"
+  ],
+  "removed": [
+    "J2",
+    "J4"
+  ],
+  "antenna_geometry_unchanged": true,
+  "existing_component_values_positions_unchanged": true,
+  "drc_violations": 0,
+  "unconnected_items": 0,
+  "schematic_parity": 0,
+  "erc_errors": 0,
+  "erc_warnings_unchanged": 6,
+  "pcb_sha256": "97244e2eb51df844540df27cbe6c81d0defc26e3d0ad16de0f18168ef56f56b8"
+}
