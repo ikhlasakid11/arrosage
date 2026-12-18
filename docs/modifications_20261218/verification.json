@@ -15,5 +15,7 @@
   "schematic_parity": 0,
   "erc_errors": 0,
   "erc_warnings_unchanged": 6,
-  "pcb_sha256": "97244e2eb51df844540df27cbe6c81d0defc26e3d0ad16de0f18168ef56f56b8"
+  "pcb_sha256": "97244e2eb51df844540df27cbe6c81d0defc26e3d0ad16de0f18168ef56f56b8",
+  "presentation_LTR_conforme_photo": true,
+  "connexions_inchangees_apres_mise_en_page": true
 }

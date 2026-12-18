@@ -44,6 +44,8 @@ Le [tableau de toutes les broches des composants conservés](modifications_20261
 
 ![Capteurs et C2 ajouté](modifications_20261218/schema_capteur.png)
 
+![Disposition du LTR reproduite depuis la photo](modifications_20261218/detail_LTR_photo.png)
+
 ![Module et deux cadres conservés](modifications_20261218/schema_Microcontroleur.png)
 
 - [DRC](modifications_20261218/DRC.json) : **0 violation, 0 connexion manquante, 0 écart schéma/PCB**.
